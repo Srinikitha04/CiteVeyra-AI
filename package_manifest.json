@@ -1,0 +1,328 @@
+{
+  "project": "CiteVeyra AI",
+  "package_type": "source_review_candidate",
+  "included_scripts": [
+    {
+      "filename": "apply_citeveyra_branding.py",
+      "sha256": "04311029e86705deeaf3cd78965000b42c44270933a22742c8fc937b49e769c7"
+    },
+    {
+      "filename": "fix_step26_evidence_policy.py",
+      "sha256": "c44d55f340bd5bd759bc055781c550f8ce1eedfa8a3a173db8f5d2421ef8f4b1"
+    },
+    {
+      "filename": "fix_step26_grounded_policy.py",
+      "sha256": "92c395c848db06ff7e84fcb15b8c03cc01e3869870afd7331cdc6443b1041a58"
+    },
+    {
+      "filename": "step05_dataset_collection.py",
+      "sha256": "0916c59d1a80213187009088ba23fc68b3c8593aaf9105832d7d1ab10ff0a965"
+    },
+    {
+      "filename": "step06_document_validation.py",
+      "sha256": "c59c982199213b6c614ac183af29646fd9bb96d91a11ab9c79e078f87baaebcc"
+    },
+    {
+      "filename": "step07_pdf_extraction.py",
+      "sha256": "e38c6b0006bab7028e3797887ed2d5376363926adc2acdde2e698a37123ab2cc"
+    },
+    {
+      "filename": "step08a_extraction_improvement.py",
+      "sha256": "31d0c95934df19b1827e0e66baa31ba50a957f11442ba2dfd744836e2010daad"
+    },
+    {
+      "filename": "step08c_unseen_page_testing.py",
+      "sha256": "5b46c1bc74c8b1e4e946cded84072c89746905d1a11d8a7d931ebdd13251997a"
+    },
+    {
+      "filename": "step08d_final_extraction.py",
+      "sha256": "c32a48660014447f78431cc4f74935e21ed2ebe7f482c105296012a6bc499101"
+    },
+    {
+      "filename": "step09_document_processing_qa.py",
+      "sha256": "179bf1d3885004745168758c905af826d8a318e7e884b6b741379542da24d185"
+    },
+    {
+      "filename": "step09_finalize_qa.py",
+      "sha256": "c1acddbd22e30fdededa7d2c5982e54cc787f076c6e32c8b9ddfc8606698c451"
+    },
+    {
+      "filename": "step10_text_preprocessing.py",
+      "sha256": "1f0dc659e5a52e09cbac83373a5a948b5a2b12fe248da0d92c2b154c2291974f"
+    },
+    {
+      "filename": "step11_fixed_size_chunking.py",
+      "sha256": "861e41b86264e02c3a224cfbbde89699c35c7ede8c1344f9c0a680ad628947f4"
+    },
+    {
+      "filename": "step12_recursive_structure_chunking.py",
+      "sha256": "a3729ace788ce59e5ce0c18ed91391c465ab0220a2457cf0a11264e40a7562fd"
+    },
+    {
+      "filename": "step13_chunking_strategy_experiment.py",
+      "sha256": "d5e9473cd983714290544d1a2a571854173ebea1041c9760be66d13d90191a77"
+    },
+    {
+      "filename": "step14_text_embeddings.py",
+      "sha256": "0f17b72517367a7871343b248bfdfb4de8ff31f975fc47398d0e84f046936762"
+    },
+    {
+      "filename": "step15_embedding_model_comparison.py",
+      "sha256": "6f9017349af1c301337713afcdae851a727613ceb002263fa85461e6f709969e"
+    },
+    {
+      "filename": "step16_vector_database.py",
+      "sha256": "d22b0a2a7c0f16165c23f79dfa8b4734063c0816881a4a2cae070f10cd698cb4"
+    },
+    {
+      "filename": "step17_bm25_keyword_search.py",
+      "sha256": "836c222c402705f54a7828f459e280a7fb3103f8abe221f90ba3d48e2a77d11a"
+    },
+    {
+      "filename": "step18_evaluation_dataset.py",
+      "sha256": "7d21de3c360f19580a4c84d18b63013f7d6967ad8541aaeb7570220992b0df4a"
+    },
+    {
+      "filename": "step18b_review_dataset.py",
+      "sha256": "0b5495202a0e54fc506c8d21ab2bee88a79075f0b91db17cf709938cd366b2bb"
+    },
+    {
+      "filename": "step19_llm_integration.py",
+      "sha256": "fee30247d05f0ece52ddd2234b8dbf75a66f5850f160c6e7bf821472bb0fa45c"
+    },
+    {
+      "filename": "step19a_prompt_improvement.py",
+      "sha256": "084c0f8f7686d10477f3ae7caad27bf9cec4122876454b0505d37f7f2ad64f06"
+    },
+    {
+      "filename": "step19b_response_guard.py",
+      "sha256": "73a199794cd5627a7858084f77429c3e67a5ea31da28405b4c60c42dc82b692c"
+    },
+    {
+      "filename": "step19c_llm_model_comparison.py",
+      "sha256": "44dfe6d79c121ff97c2d82fbc663a71653cef4e995f9cf8172547bf329ef9c1e"
+    },
+    {
+      "filename": "step19d_answer_completeness.py",
+      "sha256": "b1e52e76f0a57001f3a74e9fcdc0eb435b55a78b76a409a54b1dd59cce94d08b"
+    },
+    {
+      "filename": "step19e_final_llm_validation.py",
+      "sha256": "5928d1bf8bf80ef094b2b5e3e4b386ef68fbf3ca5b27f8ae0f65c5c09dd888ea"
+    },
+    {
+      "filename": "step20_basic_rag.py",
+      "sha256": "c4ad44c5f4df7bfb0b123a1357db9246f5b6bc6e47ca527aeecf7a62698c86fd"
+    },
+    {
+      "filename": "step21_hybrid_rag.py",
+      "sha256": "1a38cc54111408caf0a5d4dff883a96e5afeed3b80c9c5a9c8cd76c8f7b864a8"
+    },
+    {
+      "filename": "step21a_hybrid_rag_stability.py",
+      "sha256": "5adb7781851dde7bd7267cf6eef17aa377f8d41f1d595c3dd8a94715b6134b99"
+    },
+    {
+      "filename": "step22a_generation_stability.py",
+      "sha256": "39b437bf4b954af84285829497c8137e7009f225d1352095a79887143b2bc4a3"
+    },
+    {
+      "filename": "step23_retrieval_performance.py",
+      "sha256": "9a9f2b760af39c79079d9e4265f038eff029b610c4f4650131428d5e752e19f9"
+    },
+    {
+      "filename": "step24_grounded_generation.py",
+      "sha256": "7326d19b8a9296f891f0ed510c81e2737ededc334cd1a6caaa76c08d55c903b7"
+    },
+    {
+      "filename": "step24a_evidence_selection.py",
+      "sha256": "c3af9013d0f4ddabd3190463cfe1fcc39098a17854b45d57246f7f5d5fa5957c"
+    },
+    {
+      "filename": "step24b_grounding_quality.py",
+      "sha256": "6d655a1b2d0104490a167d637631703477bfa5af7a8a7f9eb610dae61c164480"
+    },
+    {
+      "filename": "step24c_deterministic_grounding.py",
+      "sha256": "ff638087ac6167ac0751cec1ffcecf72091b0ef63128e277af43ca04d029ed3d"
+    },
+    {
+      "filename": "step25_source_citations.py",
+      "sha256": "f6c97e0632cbe84613b09fea80e61a9f0673acf7b0a6fdb30db7c9c3ea84a49d"
+    },
+    {
+      "filename": "step27_multi_document_qa.py",
+      "sha256": "a1c7d3907c515832120197233cfbdec0100b892d775442c7832a42f9b6299044"
+    },
+    {
+      "filename": "step28_cross_document_reasoning.py",
+      "sha256": "0bf1212a0ed29ba0dc0849b1fda18521dd5530b36646f3be5070b10c49f65333"
+    },
+    {
+      "filename": "step28a_comparison_correction.py",
+      "sha256": "6b02b97483ddd0b173353cffbe1c21b7122e2ceb12fe74e6e213c913ac1e3885"
+    },
+    {
+      "filename": "step29_document_summarization.py",
+      "sha256": "73d894cce9ae2b17d8532c15721f54bfe1244101b3a4d3aacfebb6a0fa8fa67e"
+    },
+    {
+      "filename": "step30_document_version_comparison.py",
+      "sha256": "de563991d67ed232de0ad153ac9d994759ae5408de1a5e61f327d0d20f04dde7"
+    },
+    {
+      "filename": "step31_contradiction_detection.py",
+      "sha256": "4ed38040b8b1a1b0f2715dfcaed5319669416d35f34735e62c2141109b7179aa"
+    },
+    {
+      "filename": "step32_conversational_memory.py",
+      "sha256": "9b03d211c856fd299296dab76ddec32d60bba629a47ccf58b3e04c953987b995"
+    },
+    {
+      "filename": "step33_structured_answer_generation.py",
+      "sha256": "acc828223d04665d02565b11a259caca5f5653a919cd2b444f3e21e79cec3fd5"
+    },
+    {
+      "filename": "step33a_structured_answer_correction.py",
+      "sha256": "af3e1cc6daca79622f012bc3246d3f7f9ac79c2fefa34df96778b3d2dd4fe9d8"
+    },
+    {
+      "filename": "step34_intelligent_abstention.py",
+      "sha256": "21b0d34a10c8cd30e7a1e7845d09943709fc899a051fc707b8ec58fe21d942f4"
+    },
+    {
+      "filename": "step35_langgraph_integration.py",
+      "sha256": "b36a41d452ddae5ac3ef138f05490a6d07b58e5332355c1a6015a04b8232d09f"
+    },
+    {
+      "filename": "step36_intelligent_tool_calling.py",
+      "sha256": "2ff69d61f5554b21ed7b5c30f276608a0f4539f488559d6e350bc52c8efa6216"
+    },
+    {
+      "filename": "step37_intelligent_query_routing.py",
+      "sha256": "c9d5d6999a53071947804e950b4c927680ce686c3b707965f3773d63fbab178d"
+    },
+    {
+      "filename": "step38_autonomous_research_agent.py",
+      "sha256": "5cc41f520143137866fcf869d3a8d73dd69428eaadeb2b9912648e5a4368b01f"
+    },
+    {
+      "filename": "step38a_research_routing_fix.py",
+      "sha256": "7d4f77d4a33884f9ac9d9f3d2a8173776e12189d8360213ebadb57a85cb7dbeb"
+    },
+    {
+      "filename": "step39_intelligent_analysis_agent.py",
+      "sha256": "16913773492c68545cc6330e4bea49daf8e483264eb63149695669a601ecbf5a"
+    },
+    {
+      "filename": "step40_intelligent_verification_agent.py",
+      "sha256": "fef326f493a0cd6b0fb18dee292616b4c4e95e5d99f4258cc49de0a8b9d97b60"
+    },
+    {
+      "filename": "step41_multi_agent_collaboration.py",
+      "sha256": "175ea63983211faec93ea4938f6eed10d6ad3f072a64cede0f8b84bb0c3e3e00"
+    },
+    {
+      "filename": "step41a_multi_agent_routing_fix.py",
+      "sha256": "6180d466d5815f4cd62a468d6dad205a448055ef5e02c6ca4a65e43c0e434f6e"
+    },
+    {
+      "filename": "step42_agentic_rag_evaluation.py",
+      "sha256": "73c34f04c32718b18ebb5fadf1e25e07167b80da21a60509a23fd64f4ce007eb"
+    },
+    {
+      "filename": "step43_mcp_integration.py",
+      "sha256": "30b3b603697b37aae3be49d7fc88798cd64a1650ae95d7f7bb2f81ed06213599"
+    },
+    {
+      "filename": "step44_multimodal_document_intelligence.py",
+      "sha256": "803610f6589df418efb7e75c6b21f8fb4c3d0523f3d54ab4c3e0d73c91f918a0"
+    },
+    {
+      "filename": "step45_prompt_injection_protection.py",
+      "sha256": "5fe3daed884010de5bf0f8e24c6f2e53423c6381229f50fc3ed04b2311e166ae"
+    },
+    {
+      "filename": "step46_human_in_the_loop.py",
+      "sha256": "18ff1f3b1729b283f76dd590f5771bb5d009cfb97c11b86d04772e21d5867f9d"
+    },
+    {
+      "filename": "step47_fastapi_backend.py",
+      "sha256": "c5c4ca53b6f3a5ca902b6170303bef4dd68f618e35af512447775224a793ab30"
+    },
+    {
+      "filename": "step47a_backend_fix.py",
+      "sha256": "423dfbf07aa07514df131b88cb5c435b539964f2413f83142be1adb6cfeb6bef"
+    },
+    {
+      "filename": "step48_rest_api_client.py",
+      "sha256": "5af1643d49382a02982117a69ef94763891c758d700b368ff115ff4ef1965fd0"
+    },
+    {
+      "filename": "step49_streamlit_frontend.py",
+      "sha256": "57872c1e5ca06558f1ffb9d2ef370d5482a3a07c0258c006d5bbd0a64003b14b"
+    },
+    {
+      "filename": "step50_dynamic_pdf_upload.py",
+      "sha256": "f24a490bf121ae830fdc000e5122e11800bac42db1fcbcc679bc2a39c6c8fc72"
+    },
+    {
+      "filename": "step51_dynamic_document_indexing.py",
+      "sha256": "0835f2f30ee875a7ab57ea17f42c7b32dc41c2c7e0a4d29e2b1eec4ee6b00662"
+    },
+    {
+      "filename": "step52_dynamic_document_rag.py",
+      "sha256": "7f8bac7658642157c8e527b179c2f0557ddd4479abf2e6f1a844a445972d83da"
+    },
+    {
+      "filename": "step53_unified_application.py",
+      "sha256": "e0c583f61a879b668299b21e37409d9c83278048701f62033415ca8cff877d66"
+    },
+    {
+      "filename": "step54_citation_pdf_viewer.py",
+      "sha256": "ace36b85af203894f377d9c3eaf862f28b604c8029ec806ee0de426388ccb341"
+    },
+    {
+      "filename": "step55_integrated_citations.py",
+      "sha256": "459348569d5993c2b06aacc78a820e551cbc7b8413dd770da70c7dd647ff34b6"
+    },
+    {
+      "filename": "step55a_integration_fix.py",
+      "sha256": "729a5954e9fe24f9c17ba2996526612ded6be779a391d53a0f8d17b74c4a4ada"
+    },
+    {
+      "filename": "step56_evidence_report_export.py",
+      "sha256": "63d678e4367de59a3fd8b2709ccdb3c1e3657a472df7b80fa9390c3ad6c99e82"
+    },
+    {
+      "filename": "step57_audit_logging.py",
+      "sha256": "a013491a5edeeeb74788e851fbdcc80a2299ed8057e402b7a92e33d1031e9fb2"
+    },
+    {
+      "filename": "step58_performance_benchmark.py",
+      "sha256": "8b4e412aa78ea3a59f25e025e1c2c09eb45ee3da4620ad4ee8891e321da19bc2"
+    },
+    {
+      "filename": "step59_local_authentication.py",
+      "sha256": "86e53d3438e6c6b0dac81f42d5113e70d868c3753e92fc8ae17f74b6b15ccccc"
+    },
+    {
+      "filename": "step60_professional_ui.py",
+      "sha256": "f86ca7ca8825bff3c254a1d90f8a67445a20854ddd181ac500b31bfb25bb2f04"
+    },
+    {
+      "filename": "step61_heldout_evaluation.py",
+      "sha256": "7881b78266a8d001e9f0ed0ed8c943d40ac4215efc0e7c58a0b6e2b7f8e8a7d3"
+    },
+    {
+      "filename": "step62_human_evaluation.py",
+      "sha256": "55c3d61d834aa5db4cd68166adc059402d661120e89c1ddd9c612d07ca43f2a0"
+    },
+    {
+      "filename": "step63_final_regression.py",
+      "sha256": "fdf7cb23177b350c84baa2d1fc1649d816c7a83fb92a5d768dea286f8287ed06"
+    }
+  ],
+  "publication_ready": false,
+  "runtime_reproduction_tested": false
+}

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+*.backup
+*.login_backup
+
+# Dependencies and environments
+.venv/
+venv/
+env/
+.conda/
+
+# Private and generated artifacts
+data/
+outputs/
+models/
+artifacts/
+checkpoints/
+releases/
+logs/
+
+# Authentication and secrets
+.env
+.env.*
+!.env.example
+credentials*
+credential.json
+secrets.toml
+.streamlit/secrets.toml
+*recovery*
+*.pem
+*.key
+
+# Documents, datasets and model binaries
+*.pdf
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.jsonl
+*.sqlite
+*.db
+*.zip
+
+# Local development
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
